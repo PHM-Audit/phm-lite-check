@@ -216,6 +216,14 @@ Submission paths:
 2. Open a PR adding `docs/trials/<handle>-<date>.md`.
 
 
+## Commercial & Support
+
+- **Ready-to-use skill edition** — the same deterministic checkers, packaged as an installable agent skill: [`phm-mcp-server`](https://www.agensi.io/skills/phm-mcp-server) on Agensi ($9 one-time, works with Claude Desktop / Cursor / Cline / any MCP host).
+- **MolCheck** — the molecular/protein-structure validity gate (sibling kernel), on [Agensi](https://www.agensi.io/skills/phm-molcheck) ($14.9/mo).
+- **Enterprise use** — custom rule families, on-prem deployment, or an audit engagement: contact `14788045967@163.com`.
+
+This library itself remains MIT-licensed and free. The Agensi listings are packaged convenience editions of the same kernels; all verdict logic is deterministic and SHA-256 auditable in both editions.
+
 ## License
 
 MIT
